@@ -52,7 +52,7 @@ IC = {
 # ---------------------------------------------------------------- building blocks
 def media(src, poster=None, cls=''):
     if src.endswith('.mp4'):
-        return f'<video{cls} src="{src}" poster="{poster or src[:-4] + ".jpg"}" muted loop playsinline preload="metadata" data-bg aria-hidden="true"></video>'
+        return f'<video autoplay{cls} src="{src}" poster="{poster or src[:-4] + ".jpg"}" muted loop playsinline preload="metadata" data-bg aria-hidden="true"></video>'
     return f'<img{cls} src="{src}" alt="" loading="lazy" decoding="async">'
 
 def hero(crumb, title, lead, bg, chips=(), ctas=''):

@@ -29,7 +29,7 @@ if (hero && !reduce) {
 /* play background videos only while visible */
 const vio = new IntersectionObserver(es => es.forEach(e => {
   const v = e.target;
-  if (e.isIntersecting && !reduce && !document.hidden) { v.muted = true; v.play().catch(() => {}); } else v.pause();
+  if (e.isIntersecting && !document.hidden) { v.muted = true; v.play().catch(() => {}); } else v.pause();
 }), { threshold: .05 });
 document.querySelectorAll('video[data-bg]').forEach(v => { v.muted = true; v.playsInline = true; vio.observe(v); });
 
