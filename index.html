@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden — oficina privada para quienes crean</title>
+<meta name="claude:search" content="Landing page cinematográfica casi negra que abre con un vídeo a pantalla completa de un encuentro de alabanza y el titular de MiSion, un centro de entrenamiento ministerial, seguido del lema y su propósito. Después se recorre con scroll: tarjetas fotográficas, un capítulo inmersivo de creencias, testimonios, cifras y un gran cierre tipográfico con relojes, en un estilo editorial con grotesca blanca, itálicas serif y botones píldora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Libre+Caslon+Text:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/halden.css">
+</head>
+<body data-recede>
+
+<!-- reusable SVG defs -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="softer"><feGaussianBlur stdDeviation="50"/></filter>
+    <filter id="rock" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".008 .012" numOctaves="6" seed="7" result="n"/>
+      <feDiffuseLighting in="n" surfaceScale="14" lighting-color="#ffffff" result="l"><feDistantLight azimuth="235" elevation="32"/></feDiffuseLighting>
+      <feFlood flood-color="#9c6a3e" result="c"/>
+      <feBlend in="l" in2="c" mode="multiply"/>
+    </filter>
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".75"/></radialGradient>
+  </defs>
+</svg>
+
+<div class="veil-top"></div>
+<nav id="nav" aria-label="Principal">
+  <a class="logo" href="index.html" aria-label="MiSion, inicio"><img src="media/mision-logo-blanco.png" alt="MiSion" width="113" height="24"></a>
+  <div class="links" id="navLinks"><a href="index.html">Inicio</a><div class="dd"><button type="button" class="dd-t" aria-expanded="false" aria-controls="dd-nos">Nosotros<svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-m" id="dd-nos"><a href="vision-y-proposito.html">Visión y Propósito</a><a href="declaracion-de-fe.html">Declaración de Fe</a><a href="nuestro-equipo.html">Nuestro Equipo</a><a href="mision-musica.html">MiSion Música</a><a href="donaciones.html">Donaciones</a></div></div><div class="dd"><button type="button" class="dd-t" aria-expanded="false" aria-controls="dd-car">Carreras<svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-m dd-wide" id="dd-car"><a href="carrera-internado.html">Internado Intensivo</a><span class="dd-h">Presenciales</span><a href="carrera-de-liderazgo.html">Carrera de Liderazgo</a><a href="carrera-de-adoracion.html">Carrera de Adoración</a><a href="carrera-de-medios-audiovisuales.html">Carrera de Medios Audiovisuales</a><a href="carrera-generacion-emergente.html">Carrera Generación Emergente</a><a href="carrera-nueva-generacion.html">Carrera Nueva Generación</a><span class="dd-h">Online</span><a href="carrera-ministerial-online.html">Carrera Ministerial Online</a></div></div><a href="eventos.html">Eventos</a><a href="https://misioninstituto.com/campus/" target="_blank" rel="noopener">Campus</a><a href="contacto.html">Contacto</a><div class="m-actions"><a class="pill donate-m" href="donaciones.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13.6S2.2 10.2 2.2 6.1A2.9 2.9 0 0 1 8 4.6a2.9 2.9 0 0 1 5.8 1.5C13.8 10.2 8 13.6 8 13.6z" fill="currentColor"/></svg>Donar</a><div class="m-row"><a href="https://www.misioneditorial.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 5.5h9l-.7 8h-7.6zM6 5.5V4.5a2 2 0 0 1 4 0v1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Tienda online</a></div></div></div>
+  <button class="mtoggle circ glass" id="mtoggle" aria-label="Abrir menú" aria-expanded="false"><svg viewBox="0 0 18 18"><path d="M3 6h12M3 12h12" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <div class="nav-cta"><a class="shop" href="https://www.misioneditorial.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 5.5h9l-.7 8h-7.6zM6 5.5V4.5a2 2 0 0 1 4 0v1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg><span>Tienda online</span></a><a class="pill alumnos" href="https://misioninstituto.quinttos.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3 13.5c.8-2.4 2.7-3.6 5-3.6s4.2 1.2 5 3.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="l">Acceso alumnos</span><span class="s">Alumnos</span></a></div>
+</nav>
+
+<main id="top">
+<!-- ============ HERO FILM ============ -->
+<section class="hero" id="hero" aria-label="Apertura">
+<div class="hero-frame">
+  <div class="vstage" id="vstage" aria-hidden="true">
+    <div class="vpar" id="vpar">
+      <video class="scene" id="heroVideo" src="media/hero.mp4" poster="media/hero-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+      <div class="grade"></div>
+      <div class="leak"></div><div class="leak l2"></div>
+      <div class="streak"></div>
+      <div class="dots"></div>
+    </div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="shade"></div>
+  <div class="hero-c">
+    <h1 id="h1" data-split>Equipando hijos de Dios para manifestar su <em>Reino.</em></h1>
+    <div class="side">
+      <button class="gbtn glass" id="filmBtn" aria-pressed="false">
+        <svg viewBox="0 0 16 16" id="filmIco"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6 5h1.4v6H6zM8.6 5H10v6H8.6z" fill="currentColor"/></svg>
+        <span>Pausar la película</span>
+      </button>
+      <p>MiSion es un centro de entrenamiento ministerial donde hombres y mujeres son preparados para manifestar el Reino de Dios en la tierra.</p>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</div>
+</section>
+
+<!-- ============ STATEMENT + AUDIENCE ============ -->
+<section class="purpose light" aria-label="Propósito">
+  <div class="statement rv">
+    <span class="badge glass">Nuestro lema</span>
+    <h2 style="margin-top:28px">«Entrenando hijos e hijas de Dios para manifestar el <em>Reino eterno</em> en las naciones»</h2>
+    <p>El propósito de MiSion es entrenar a una generación de líderes que, a través de distintas operaciones y ministerios, sean agentes de transformación, edificación y expansión de cada iglesia local y a través de esta, poder ser luz en el mundo.</p>
+    <p>Bajo este lema entendemos que el plan de Dios para la tierra se llevará a cabo a través de una Iglesia preparada, sana y activa en los dones y poder del Espíritu Santo.</p>
+  </div>
+  <div class="orbit rv" id="orbit" role="region" aria-roledescription="globo" aria-label="Países de donde vienen nuestros alumnos" tabindex="0"></div>
+</section>
+
+<section class="verse" id="verse" aria-label="Versículo">
+  <div class="verse-bg" id="verseBg" aria-hidden="true"><img src="media/verso-fondo.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="verse-veil" aria-hidden="true"></div>
+  <figure class="verse-c">
+    <blockquote class="rv"><p>“He aquí que viene con las nubes, y <em>todo ojo</em> le verá.”</p></blockquote>
+    <figcaption class="rv" style="--dl:.25s"><span class="badge glass">Apocalipsis 1:7</span></figcaption>
+  </figure>
+</section>
+
+<section id="enfoque" class="light" aria-label="Opciones de entrenamiento">
+  <div class="statement rv">
+    <span class="eyebrow">Carreras ministeriales</span>
+    <h2>Formamos líderes que transforman su iglesia, su ciudad y las <em>naciones.</em></h2>
+    <p>Capacitación técnica, teológica y práctica en un entorno de adoración, intimidad con Dios y pasión por Jesús.</p>
+  </div>
+  <div class="accs rv" id="accs">
+    <article class="acc on" data-i="0">
+      <button class="acc-strip" aria-expanded="true" aria-controls="acc-presencial">
+        <video class="acc-v" src="media/opt-presencial.mp4" poster="media/opt-presencial.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+        <span class="acc-label">Presencial</span>
+        <span class="acc-plus" aria-hidden="true"></span>
+      </button>
+      <div class="acc-panel" id="acc-presencial" role="region" aria-label="Carreras presenciales">
+        <div class="acc-media"><video src="media/opt-presencial.mp4" poster="media/opt-presencial.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video><img class="acc-peek" data-k="0" src="media/pages/card-adoracion.jpg" alt="" loading="lazy"><img class="acc-peek" data-k="1" src="media/pages/card-liderazgo.jpg" alt="" loading="lazy"><img class="acc-peek" data-k="2" src="media/pages/card-medios.jpg" alt="" loading="lazy"><img class="acc-peek" data-k="3" src="media/pages/card-emergente.jpg" alt="" loading="lazy"><img class="acc-peek" data-k="4" src="media/pages/nuevagen.jpg" alt="" loading="lazy"><div class="acc-tint"></div></div>
+        <div class="acc-copy">
+          <span class="acc-eyebrow">Modalidad presencial · 5 carreras</span>
+          <h3>Carreras presenciales</h3>
+          <p>Formamos líderes facilitadores, capaces de desarrollar ministerios que transformen sus áreas de influencia en sus iglesias locales, ciudades y naciones.</p>
+          <ul class="acc-list rich"><li><a href="carrera-de-adoracion.html" data-k="0"><img class="ar-th" src="media/pages/card-adoracion.jpg" alt="" loading="lazy" width="56" height="56"><span class="ar-t"><b>Adoración</b><small>Presencial · 3 años</small></span><span class="ar-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li><li><a href="carrera-de-liderazgo.html" data-k="1"><img class="ar-th" src="media/pages/card-liderazgo.jpg" alt="" loading="lazy" width="56" height="56"><span class="ar-t"><b>Liderazgo</b><small>Presencial · 3 años</small></span><span class="ar-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li><li><a href="carrera-de-medios-audiovisuales.html" data-k="2"><img class="ar-th" src="media/pages/card-medios.jpg" alt="" loading="lazy" width="56" height="56"><span class="ar-t"><b>Medios audiovisuales</b><small>Presencial · 2 años</small></span><span class="ar-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li><li><a href="carrera-generacion-emergente.html" data-k="3"><img class="ar-th" src="media/pages/card-emergente.jpg" alt="" loading="lazy" width="56" height="56"><span class="ar-t"><b>Generación emergente</b><small>Adolescentes · 3 años</small></span><span class="ar-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li><li><a href="carrera-nueva-generacion.html" data-k="4"><img class="ar-th" src="media/pages/nuevagen.jpg" alt="" loading="lazy" width="56" height="56"><span class="ar-t"><b>Nueva generación</b><small>Niños · 2 años</small></span><span class="ar-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li></ul>
+        </div>
+      </div>
+    </article>
+    <article class="acc" data-i="1">
+      <button class="acc-strip" aria-expanded="false" aria-controls="acc-internado">
+        <video class="acc-v" src="media/opt-internado.mp4" poster="media/opt-internado.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+        <span class="acc-label">Internado</span>
+        <span class="acc-plus" aria-hidden="true"></span>
+      </button>
+      <div class="acc-panel" id="acc-internado" role="region" aria-label="Vive el entrenamiento a tiempo completo">
+        <div class="acc-media"><video src="media/opt-internado.mp4" poster="media/opt-internado.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video><img class="acc-peek" data-k="0" src="media/pages/card-internado.jpg" alt="" loading="lazy"><div class="acc-tint"></div></div>
+        <div class="acc-copy">
+          <span class="acc-eyebrow">Internado · Modalidad presencial</span>
+          <h3>Vive el entrenamiento a tiempo completo</h3>
+          <p>Para quienes viven fuera de Buenos Aires y anhelan ser entrenados en un contexto de pasión por Dios, experimentando la cultura del Reino de forma práctica e intensiva.</p>
+          <ul class="acc-list rich"><li><a href="carrera-internado.html" data-k="0"><img class="ar-th" src="media/pages/card-internado.jpg" alt="" loading="lazy" width="56" height="56"><span class="ar-t"><b>Internado intensivo</b><small>Residencia · 3 años</small></span><span class="ar-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li></ul>
+        </div>
+      </div>
+    </article>
+    <article class="acc" data-i="2">
+      <button class="acc-strip" aria-expanded="false" aria-controls="acc-online">
+        <video class="acc-v" src="media/opt-online.mp4" poster="media/opt-online.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+        <span class="acc-label">Online</span>
+        <span class="acc-plus" aria-hidden="true"></span>
+      </button>
+      <div class="acc-panel" id="acc-online" role="region" aria-label="Entrénate desde donde estés">
+        <div class="acc-media"><video src="media/opt-online.mp4" poster="media/opt-online.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video><img class="acc-peek" data-k="0" src="media/pages/card-online.jpg" alt="" loading="lazy"><img class="acc-peek" data-k="1" src="media/opt-online.jpg" alt="" loading="lazy"><div class="acc-tint"></div></div>
+        <div class="acc-copy">
+          <span class="acc-eyebrow">MiSion Online · Modalidad online</span>
+          <h3>Entrénate desde donde estés</h3>
+          <p>Transfórmate en un mensajero del Reino de los Cielos en tu comunidad y ciudad, con un sistema de entrenamiento que te permitirá crecer integralmente.</p>
+          <ul class="acc-list rich"><li><a href="carrera-ministerial-online.html" data-k="0"><img class="ar-th" src="media/pages/card-online.jpg" alt="" loading="lazy" width="56" height="56"><span class="ar-t"><b>Carrera ministerial online</b><small>Online · 3 años</small></span><span class="ar-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li><li><a href="https://misiononline.com/" target="_blank" rel="noopener" data-k="1"><img class="ar-th" src="media/opt-online.jpg" alt="" loading="lazy" width="56" height="56"><span class="ar-t"><b>Cursos</b><small>Formación libre · misiononline.com</small></span><span class="ar-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li></ul>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ BELIEF (sticky) ============ -->
+<section class="belief" id="belief" aria-label="Lo que creemos">
+  <div class="bstage">
+    <div class="bmedia" id="bmedia">
+      <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="1440" height="900" fill="#3a2414" filter="url(#rock)"/>
+        <rect width="1440" height="900" fill="#2a170a" opacity=".35"/>
+        <!-- climbing hand -->
+        <g transform="translate(860 300) rotate(-12)">
+          <path d="M0 260 C-10 180 0 110 30 70 L60 30 C70 14 92 16 96 34 L92 90 L118 20 C126 0 150 4 150 24 L140 96 L170 34 C180 16 204 22 200 44 L180 120 L210 76 C222 60 244 70 236 90 L190 210 C175 250 150 290 120 330 L40 360Z" fill="#0f0905"/>
+          <path d="M60 30 C70 14 92 16 96 34M118 20 C126 0 150 4 150 24M170 34 C180 16 204 22 200 44" fill="none" stroke="#e8b47c" stroke-width="3" opacity=".6"/>
+          <path d="M30 70 L60 30" stroke="#f1d2ac" stroke-width="10" opacity=".25" stroke-linecap="round"/>
+        </g>
+        <rect width="1440" height="900" fill="url(#vig)"/>
+      </svg>
+      <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+    </div>
+    <div class="btext" id="btext">
+      <div class="eyebrow">Lo que creemos</div>
+      <p class="bline">El talento merece <em>tiempo</em>, no prisa.</p>
+      <p class="bline">Las mejores decisiones se toman <em>a décadas</em> vista.</p>
+      <p class="bline">Una relación vale más que <em>cualquier</em> producto.</p>
+      <p class="bline">Lo que construyes debería <em>sobrevivirte.</em></p>
+      <a class="gbtn glass" href="servicios.html">Conoce cómo trabajamos <svg><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CURSOS (orbit flip slider) ============ -->
+<section id="cursos" aria-label="Cursos MiSion Online">
+  <div class="statement rv" style="padding-top:180px">
+    <img class="mo-logo" src="media/mision-online-logo.png" alt="MiSion Online" width="919" height="157">
+    <h2>Transfórmate en un mensajero del <em>Reino de los Cielos</em> en tu comunidad y ciudad.</h2>
+    <p>Biblia, profecía, liderazgo y vida en el Espíritu, en video y a tu ritmo.</p>
+  </div>
+  <div class="tgh rv" id="tgh">
+    <div class="tgh-band" id="tghBand"></div>
+  </div>
+  <div class="tgh-ui">
+    <p class="tgh-caption" id="tghCaption" aria-live="polite" data-default="Pasa el cursor sobre una portada para ver el curso">Pasa el cursor sobre una portada para ver el curso</p>
+    <div class="ofs-cta">
+      <a class="pill" href="https://misiononline.com/courses" target="_blank" rel="noopener">Ver todos los cursos <svg><use href="#arrow"/></svg></a>
+      <a class="gbtn glass" href="https://misiononline.com/p/membresia" target="_blank" rel="noopener">Acceso con membresía <svg><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+
+<div class="statement rv" style="padding-top:180px"><h2>Un entrenamiento que se mide en <em>frutos.</em></h2></div>
+  <div class="sb" id="stats">
+    <article class="sb-card sb-main rv">
+      <div class="sb-lines" aria-hidden="true"></div>
+      <div><span class="sb-tag">Entrenando desde 2003</span><p class="sb-big"><span class="num" data-to="23">23<i> años</i></span></p></div>
+      <p class="sb-txt">Formando hombres y mujeres llenos del Espíritu Santo para manifestar el Reino de Dios en las naciones.</p>
+    </article>
+    <article class="sb-card sb-wide rv" style="--dl:.1s">
+      <div><span class="sb-lab">Carreras y programas</span><p class="sb-mid"><span class="num" data-to="7">7</span></p><p class="sb-sub">Presenciales, online e internado</p></div>
+      <div class="sb-bars" aria-hidden="true"><i style="--h:34%;--d:0.00s"></i><i style="--h:44%;--d:0.06s"></i><i style="--h:52%;--d:0.12s"></i><i style="--h:62%;--d:0.18s"></i><i style="--h:74%;--d:0.24s"></i><i style="--h:86%;--d:0.30s"></i><i style="--h:100%;--d:0.36s"></i></div>
+    </article>
+    <article class="sb-card sb-sm rv" style="--dl:.18s">
+      <p class="sb-mid"><span class="num" data-to="7">7</span></p><span class="sb-lab">Pilares de formación</span>
+    </article>
+    <article class="sb-card sb-row rv" style="--dl:.26s">
+      <span class="sb-ico" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 2"/></svg></span>
+      <div><p class="sb-row-v"><span class="num" data-to="24">24<i> h</i></span></p><span class="sb-lab">Jornadas de adoración e intercesión</span></div>
+    </article>
+  </div>
+</section>
+
+<section class="aperture light" id="aperture" aria-label="Internado 2026">
+  <div class="ap-stage" id="apStage">
+    <h2 class="ap-title">
+      <span class="ap-a">Prepárate para</span>
+      <span class="ap-slot" id="apSlot" aria-hidden="true"></span>
+      <span class="ap-b"><em>las naciones.</em></span>
+    </h2>
+    <div class="ap-window" id="apWindow">
+      <video class="ap-v" src="media/opt-internado.mp4" poster="media/opt-internado.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      <div class="ap-shade" aria-hidden="true"></div>
+      <div class="ap-rings" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><i></i></div>
+      <div class="ap-content" id="apContent">
+        <span class="badge glass">Internado 2026 · Inscripciones abiertas</span>
+        <p class="ap-big" aria-hidden="true">Prepárate para <em>las naciones.</em></p>
+        <p class="ap-desc">Vive el entrenamiento a tiempo completo, en un contexto de pasión por Dios, experimentando la cultura del Reino de forma práctica e intensiva.</p>
+        <div class="ap-ctas">
+          <a class="pill" href="solicitar.html#formulario">Solicitar mi plaza <svg><use href="#arrow"/></svg></a>
+          <a class="gbtn glass" href="carrera-internado.html">Ver el programa</a>
+        </div>
+      </div>
+    </div>
+    <p class="ap-hint" aria-hidden="true"><span>↓</span> Desliza para abrir</p>
+  </div>
+</section>
+
+<section class="invite" id="contacto">
+  <h2 class="rv">Cuando estés listo, estaremos aquí <em>para el largo plazo.</em></h2>
+  <a class="pill rv" style="--dl:.15s" href="solicitar.html#formulario">Hablemos <svg><use href="#arrow"/></svg></a>
+  <div class="nl rv" style="--dl:.25s" id="newsletter">
+    <div class="nl-txt">
+      <span class="nl-eyebrow"><i></i>Newsletter MiSion</span>
+      <h3>Novedades del Instituto, <em>en tu correo.</em></h3>
+      <p>Inscripciones, congresos y recursos para tu vida ministerial. Un correo al mes, sin spam.</p>
+    </div>
+    <form class="nl-form" novalidate>
+      <label class="sr" for="nl-email">Tu correo electrónico</label>
+      <div class="nl-field">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2.5"/><path d="m3.5 6 6.5 5 6.5-5"/></svg>
+        <input id="nl-email" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+        <button type="submit">Suscribirme <svg><use href="#arrow"/></svg></button>
+      </div>
+      <p class="nl-note" aria-live="polite">Puedes darte de baja cuando quieras.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="cf-wrap" id="oficinas">
+<footer class="cf">
+  <div class="cf-in">
+    <div class="cf-top">
+      <div class="cf-brand">
+        <img class="flogo" src="media/mision-logo-blanco.png" alt="MiSion" width="151" height="32">
+        <p class="cf-sign">Manifestando su <em>Reino.</em></p>
+        <p class="cf-tag">Centro de entrenamiento ministerial desde 2003.</p>
+      </div>
+      <div class="cf-cols"><div><h4>Nosotros</h4><ul><li><a href="vision-y-proposito.html" >Visión y Propósito</a></li><li><a href="declaracion-de-fe.html" >Declaración de Fe</a></li><li><a href="nuestro-equipo.html" >Nuestro Equipo</a></li><li><a href="mision-musica.html" >MiSion Música</a></li></ul></div><div><h4>Carreras</h4><ul><li><a href="carrera-internado.html" >Internado Intensivo</a></li><li><a href="carrera-de-liderazgo.html" >Liderazgo</a></li><li><a href="carrera-de-adoracion.html" >Adoración</a></li><li><a href="carrera-ministerial-online.html" >Ministerial Online</a></li></ul></div><div><h4>Accesos</h4><ul><li><a href="eventos.html" >Eventos</a></li><li><a href="https://misioninstituto.com/campus/" target="_blank" rel="noopener">Campus</a></li><li><a href="donaciones.html" >Donar</a></li><li><a href="https://misioninstituto.quinttos.com" target="_blank" rel="noopener">Acceso alumnos</a></li><li><a href="contacto.html" >Contacto</a></li></ul></div></div>
+    </div>
+    <div class="cf-base">
+      <p>© <span id="yr">2026</span> MiSion Instituto · Benavidez 280, Monte Grande · <a href="mailto:info@misioninstituto.com">info@misioninstituto.com</a></p>
+      <div class="cf-soc" aria-label="Redes">
+      <a href="https://www.instagram.com/mision_instituto/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 16 16"><path d="M8 1.4c2.1 0 2.4 0 3.2.05 2.2.1 3.2 1.1 3.3 3.3.05.8.05 1.1.05 3.2s0 2.4-.05 3.2c-.1 2.2-1.1 3.2-3.3 3.3-.8.05-1.1.05-3.2.05s-2.4 0-3.2-.05c-2.2-.1-3.2-1.1-3.3-3.3C1.4 10.4 1.4 10.1 1.4 8s0-2.4.05-3.2c.1-2.2 1.1-3.2 3.3-3.3C5.6 1.4 5.9 1.4 8 1.4zM8 4.6a3.4 3.4 0 100 6.8 3.4 3.4 0 000-6.8zm0 5.6a2.2 2.2 0 110-4.4 2.2 2.2 0 010 4.4zm3.5-6.5a.8.8 0 100 1.6.8.8 0 000-1.6z"/></svg></a>
+      <a href="https://www.youtube.com/@MiSionCEM" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 16 16"><path d="M15.3 4.6a2 2 0 00-1.4-1.4C12.7 2.9 8 2.9 8 2.9s-4.7 0-5.9.3A2 2 0 00.7 4.6 21 21 0 00.4 8a21 21 0 00.3 3.4 2 2 0 001.4 1.4c1.2.3 5.9.3 5.9.3s4.7 0 5.9-.3a2 2 0 001.4-1.4c.2-1.1.3-2.3.3-3.4s-.1-2.3-.3-3.4zM6.5 10.2V5.8L10.4 8z"/></svg></a>
+      <a href="https://www.facebook.com/mision.instituto" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 16 16"><path d="M9.2 15V8.6h2.1l.3-2.5H9.2V4.5c0-.7.2-1.2 1.2-1.2h1.3V1.1A17 17 0 009.8 1C8 1 6.7 2.1 6.7 4.2v1.9H4.6v2.5h2.1V15z"/></svg></a>
+    </div>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="js/scenes.js"></script>
+<script src="js/halden.js"></script>
+<script src="js/orbit.js"></script>
+<script src="js/tilted-grid.js"></script>
+<script>
+{
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* film toggle */
+/* hero video: always autoplay (muted), retry if the browser blocks it */
+const hv = document.getElementById('heroVideo');
+if (hv) {
+  hv.muted = true; hv.defaultMuted = true; hv.playsInline = true;
+  const tryPlay = () => { if (!document.getElementById('hero').classList.contains('paused')) hv.play().catch(() => {}); };
+  tryPlay(); hv.addEventListener('loadeddata', tryPlay, { once: true }); hv.addEventListener('canplay', tryPlay, { once: true });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) tryPlay(); });
+  ['pointerdown', 'touchstart', 'keydown', 'scroll'].forEach(ev => addEventListener(ev, function f() { if (hv.paused) tryPlay(); removeEventListener(ev, f); }, { passive: true }));
+}
+const hero = document.getElementById('hero'), fb = document.getElementById('filmBtn');
+fb.addEventListener('click', () => {
+  const p = hero.classList.toggle('paused');
+  const v = document.getElementById('heroVideo'); if (v) { p ? v.pause() : v.play().catch(() => {}); }
+  fb.setAttribute('aria-pressed', p);
+  fb.querySelector('span').textContent = p ? 'Reanudar la película' : 'Pausar la película';
+  document.getElementById('filmIco').innerHTML = '<circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/>' +
+    (p ? '<path d="M6.5 5.2v5.6L11 8z" fill="currentColor"/>' : '<path d="M6 5h1.4v6H6zM8.6 5H10v6H8.6z" fill="currentColor"/>');
+});
+document.getElementById('filmIco').innerHTML = '<circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6 5h1.4v6H6zM8.6 5H10v6H8.6z" fill="currentColor"/>';
+
+/* hero video: mouse + scroll parallax */
+{
+  const vp = document.getElementById('vpar'), hc = hero.querySelector('.hero-c');
+  let mx = 0, my = 0, tx = 0, ty = 0, run = false;
+  const fine = matchMedia('(pointer: fine)').matches;
+  if (fine && !reduce) hero.addEventListener('pointermove', e => {
+    const r = hero.getBoundingClientRect();
+    tx = ((e.clientX - r.left) / r.width - .5) * -28;
+    ty = ((e.clientY - r.top) / r.height - .5) * -18;
+  });
+  hero.addEventListener('pointerleave', () => { tx = 0; ty = 0; });
+  const frame = () => {
+    const h = hero.offsetHeight, p = Math.max(0, Math.min(1, scrollY / h));
+    mx += (tx - mx) * .06; my += (ty - my) * .06;
+    vp.style.transform = `translate3d(${mx.toFixed(2)}px,${(my + p * 120).toFixed(2)}px,0) scale(${(1.04 + p * .14).toFixed(4)})`;
+    vp.style.filter = `blur(${(p * 8).toFixed(2)}px) brightness(${(1 - p * .45).toFixed(3)})`;
+    hc.style.transform = `translateY(${(-p * 90).toFixed(1)}px)`;
+    hc.style.opacity = (1 - p * 1.4).toFixed(3);
+    if (run) requestAnimationFrame(frame);
+  };
+  if (!reduce) new IntersectionObserver(([e]) => { const was = run; run = e.isIntersecting; if (run && !was) requestAnimationFrame(frame); }).observe(hero);
+}
+
+/* verse band: slow parallax */
+{
+  const vs = document.getElementById('verse'), vb = document.getElementById('verseBg');
+  let on = false;
+  const tick = () => {
+    const r = vs.getBoundingClientRect(), k = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
+    vb.style.transform = `translate3d(0,${(k * -90).toFixed(1)}px,0) scale(1.18)`;
+    if (on) requestAnimationFrame(tick);
+  };
+  if (!reduce) new IntersectionObserver(([e]) => { const w = on; on = e.isIntersecting; vs.classList.toggle('in', on || vs.classList.contains('in')); if (on && !w) requestAnimationFrame(tick); }).observe(vs);
+  else vs.classList.add('in');
+}
+
+/* training accordion */
+{
+
+/* careers rows: preview the career banner in the media column on hover/focus */
+document.querySelectorAll('.acc-panel').forEach(pn => {
+  const peeks = pn.querySelectorAll('.acc-peek');
+  const show = k => peeks.forEach(im => im.classList.toggle('on', im.dataset.k === k));
+  pn.querySelectorAll('.acc-list.rich a').forEach(a => {
+    a.addEventListener('mouseenter', () => show(a.dataset.k)); a.addEventListener('focus', () => show(a.dataset.k));
+  });
+  const list = pn.querySelector('.acc-list.rich');
+  if (list) { list.addEventListener('mouseleave', () => show(null)); list.addEventListener('focusout', e => { if (!list.contains(e.relatedTarget)) show(null); }); }
+});
+  const wrap = document.getElementById('accs'), items = [...wrap.querySelectorAll('.acc')];
+  let seen = false;
+  const sync = () => items.forEach(it => {
+    const on = it.classList.contains('on');
+    it.querySelectorAll('video').forEach(v => { if (on && seen && !reduce && v.closest('.acc-media')) v.play().catch(() => {}); else v.pause(); });
+  });
+  const open = it => { items.forEach(x => { const on = x === it; x.classList.toggle('on', on); x.querySelector('.acc-strip').setAttribute('aria-expanded', on); }); sync(); };
+  items.forEach(it => it.querySelector('.acc-strip').addEventListener('click', () => open(it)));
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; sync(); }, { threshold: .3 }).observe(wrap);
+}
+
+/* nav turns dark over light sections */
+{
+  const check = () => { const y = 60; document.body.classList.toggle('nav-light', [...document.querySelectorAll('section.light')].some(l => { const r = l.getBoundingClientRect(); return r.top <= y && r.bottom >= y; })); };
+  window.__navCheck = check; addEventListener('scroll', check, { passive: true }); addEventListener('resize', check); check();
+}
+
+/* aperture: the window between the headline halves opens with scroll */
+{
+  const sec = document.getElementById('aperture'), stage = document.getElementById('apStage');
+  const slot = document.getElementById('apSlot'), win = document.getElementById('apWindow'), content = document.getElementById('apContent');
+  const rings = sec.querySelector('.ap-rings'), a = sec.querySelector('.ap-a'), b = sec.querySelector('.ap-b'), hint = sec.querySelector('.ap-hint'), vid = sec.querySelector('.ap-v');
+  // cubic-bezier(.76,0,.24,1)
+  const bez = (x1, y1, x2, y2) => t => { let lo = 0, hi = 1, u = t; for (let i = 0; i < 20; i++) { u = (lo + hi) / 2; const x = 3 * (1 - u) ** 2 * u * x1 + 3 * (1 - u) * u * u * x2 + u ** 3; x < t ? (lo = u) : (hi = u); } return 3 * (1 - u) ** 2 * u * y1 + 3 * (1 - u) * u * u * y2 + u ** 3; };
+  const ease = bez(.76, 0, .24, 1), cl = v => Math.min(1, Math.max(0, v));
+  let inset = null, on = false;
+  const measure = () => { const s = stage.getBoundingClientRect(), h = slot.getBoundingClientRect(); inset = { t: h.top - s.top, r: s.right - h.right, b: s.bottom - h.bottom, l: h.left - s.left }; };
+  const render = () => {
+    const r = sec.getBoundingClientRect(), p = reduce ? 1 : cl(-r.top / Math.max(1, r.height - innerHeight));
+    if (!inset) measure();
+    const o = ease(cl(p / .6)), c = 1 - o;
+    const clip = `inset(${(inset.t * c).toFixed(1)}px ${(inset.r * c).toFixed(1)}px ${(inset.b * c).toFixed(1)}px ${(inset.l * c).toFixed(1)}px round ${(20 * c).toFixed(1)}px)`;
+    win.style.clipPath = win.style.webkitClipPath = clip;
+    const fade = 1 - cl(o / .7);
+    // rings: marked while the window is small, fading out as it finishes opening
+    const rf = cl((p - .22) / .38);
+    rings.style.opacity = (1 - rf * rf * (3 - 2 * rf)).toFixed(3);
+    rings.style.transform = `scale(${(1 + .35 * o).toFixed(3)})`;
+    a.style.transform = `translateX(${-40 * o}vw)`; b.style.transform = `translateX(${40 * o}vw)`;
+    a.style.opacity = b.style.opacity = hint.style.opacity = fade;
+    const rv = cl((p - .5) / .25);
+    content.style.opacity = rv; content.style.transform = `translateY(${24 * (1 - rv)}px)`;
+    content.inert = rv < .5;
+    if (sec.classList.contains('light') !== (o < .5)) { sec.classList.toggle('light', o < .5); window.__navCheck?.(); }
+    if (on && !reduce && o > .02) vid.play().catch(() => {}); else vid.pause();
+  };
+  if (reduce) sec.classList.add('ap-static');
+  new ResizeObserver(() => { inset = null; render(); }).observe(stage);
+  new IntersectionObserver(([e]) => { on = e.isIntersecting; render(); }).observe(sec);
+  addEventListener('scroll', () => { if (on) render(); }, { passive: true });
+  render();
+}
+
+/* nav recede + belief scroll scene */
+const belief = document.getElementById('belief'),
+      bm = document.getElementById('bmedia'), bt = document.getElementById('btext'),
+      lines = [...document.querySelectorAll('.bline')];
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = t => 1 - Math.pow(1 - t, 3);
+let ticking = false;
+const onScroll = () => {
+  ticking = false;
+  const r = belief.getBoundingClientRect();
+  const p = clamp(-r.top / (r.height - innerHeight), 0, 1);
+  const e = ease(clamp(p / .28, 0, 1));
+  bm.style.setProperty('--iy', (22 * (1 - e)) + '%');
+  bm.style.setProperty('--ix', (30 * (1 - e)) + '%');
+  bm.style.setProperty('--r', (10 * (1 - e)) + 'px');
+  bm.style.setProperty('--s', (1.15 - .15 * e).toFixed(3));
+  bm.style.setProperty('--dim', (.15 + .4 * e).toFixed(2));
+  bt.style.setProperty('--to', clamp((p - .18) / .1, 0, 1).toFixed(2));
+  const pos = clamp((p - .26) / .66, 0, .999) * lines.length - .5;
+  lines.forEach((l, k) => {
+    const d = k - pos, a = Math.min(1, Math.abs(d));
+    l.style.opacity = (1 - a * .78).toFixed(2);
+    l.style.filter = `blur(${(a * 5).toFixed(1)}px)`;
+    l.style.transform = `translateZ(${(-a * 120).toFixed(0)}px) rotateX(${(clamp(d, -1, 1) * 18).toFixed(1)}deg)`;
+  });
+};
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+addEventListener('resize', onScroll);
+onScroll();
+
+/* chalk dust */
+const cv = document.getElementById('dust'), cx = cv.getContext('2d');
+let parts = [];
+const size = () => {
+  cv.width = cv.clientWidth * devicePixelRatio; cv.height = cv.clientHeight * devicePixelRatio;
+  parts = Array.from({ length: 70 }, () => ({ x: Math.random() * cv.width, y: Math.random() * cv.height, r: (Math.random() * 1.8 + .4) * devicePixelRatio, v: Math.random() * .3 + .1, a: Math.random() * .5 + .15, w: Math.random() * 6.28 }));
+};
+const roDust = new ResizeObserver(size); roDust.observe(cv);
+const dust = () => {
+  cx.clearRect(0, 0, cv.width, cv.height);
+  for (const q of parts) {
+    q.y -= q.v * devicePixelRatio; q.w += .01; q.x += Math.sin(q.w) * .3;
+    if (q.y < -5) { q.y = cv.height + 5; q.x = Math.random() * cv.width; }
+    cx.fillStyle = `rgba(255,236,205,${q.a})`; cx.beginPath(); cx.arc(q.x, q.y, q.r, 0, 6.28); cx.fill();
+  }
+  if (!reduce) requestAnimationFrame(dust);
+};
+dust();
+
+}
+</script>
+</body>
+</html>

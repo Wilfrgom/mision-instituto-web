@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Libre+Caslon+Text:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/halden.css">
+<link rel="stylesheet" href="css/pages.css">
+<title>Donaciones — MiSion Instituto</title>
+<meta name="description" content="Tu siembra sostiene el entrenamiento de esta generación, el cuarto de oración Betania, becas y el nuevo campus.">
+</head>
+<body data-recede>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="softer"><feGaussianBlur stdDeviation="50"/></filter>
+    <filter id="rock" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".008 .012" numOctaves="6" seed="7" result="n"/>
+      <feDiffuseLighting in="n" surfaceScale="14" lighting-color="#ffffff" result="l"><feDistantLight azimuth="235" elevation="32"/></feDiffuseLighting>
+      <feFlood flood-color="#9c6a3e" result="c"/>
+      <feBlend in="l" in2="c" mode="multiply"/>
+    </filter>
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".75"/></radialGradient>
+  </defs>
+</svg>
+<div class="veil-top"></div>
+<nav id="nav" aria-label="Principal">
+  <a class="logo" href="index.html" aria-label="MiSion, inicio"><img src="media/mision-logo-blanco.png" alt="MiSion" width="113" height="24"></a>
+  <div class="links" id="navLinks"><a href="index.html">Inicio</a><div class="dd"><button type="button" class="dd-t" aria-expanded="false" aria-controls="dd-nos">Nosotros<svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-m" id="dd-nos"><a href="vision-y-proposito.html">Visión y Propósito</a><a href="declaracion-de-fe.html">Declaración de Fe</a><a href="nuestro-equipo.html">Nuestro Equipo</a><a href="mision-musica.html">MiSion Música</a><a href="donaciones.html">Donaciones</a></div></div><div class="dd"><button type="button" class="dd-t" aria-expanded="false" aria-controls="dd-car">Carreras<svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-m dd-wide" id="dd-car"><a href="carrera-internado.html">Internado Intensivo</a><span class="dd-h">Presenciales</span><a href="carrera-de-liderazgo.html">Carrera de Liderazgo</a><a href="carrera-de-adoracion.html">Carrera de Adoración</a><a href="carrera-de-medios-audiovisuales.html">Carrera de Medios Audiovisuales</a><a href="carrera-generacion-emergente.html">Carrera Generación Emergente</a><a href="carrera-nueva-generacion.html">Carrera Nueva Generación</a><span class="dd-h">Online</span><a href="carrera-ministerial-online.html">Carrera Ministerial Online</a></div></div><a href="eventos.html">Eventos</a><a href="https://misioninstituto.com/campus/" target="_blank" rel="noopener">Campus</a><a href="contacto.html">Contacto</a><div class="m-actions"><a class="pill donate-m" href="donaciones.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13.6S2.2 10.2 2.2 6.1A2.9 2.9 0 0 1 8 4.6a2.9 2.9 0 0 1 5.8 1.5C13.8 10.2 8 13.6 8 13.6z" fill="currentColor"/></svg>Donar</a><div class="m-row"><a href="https://www.misioneditorial.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 5.5h9l-.7 8h-7.6zM6 5.5V4.5a2 2 0 0 1 4 0v1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Tienda online</a></div></div></div>
+  <button class="mtoggle circ glass" id="mtoggle" aria-label="Abrir menú" aria-expanded="false"><svg viewBox="0 0 18 18"><path d="M3 6h12M3 12h12" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <div class="nav-cta"><a class="shop" href="https://www.misioneditorial.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 5.5h9l-.7 8h-7.6zM6 5.5V4.5a2 2 0 0 1 4 0v1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg><span>Tienda online</span></a><a class="pill alumnos" href="https://misioninstituto.quinttos.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3 13.5c.8-2.4 2.7-3.6 5-3.6s4.2 1.2 5 3.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span class="l">Acceso alumnos</span><span class="s">Alumnos</span></a></div>
+</nav>
+
+<main id="top">
+<section class="pg-hero" aria-label="Apertura">
+  <div class="pg-media" aria-hidden="true"><img src="media/pages/auditorio.jpg" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="shade"></div><div class="grain" aria-hidden="true"></div>
+  <div class="pg-hero-c">
+    <div><div class="crumbs" role="navigation" aria-label="Ruta"><a href="index.html">Inicio</a><i></i><span>Nosotros</span><i></i><span>Donaciones</span></div><h1 data-split>El alma generosa será <em>prosperada.</em></h1></div>
+    <div class="pg-side"><div class="chips"><span class="badge glass">Proverbios<b>11:25</b></span></div><p>Gracias al aporte de muchos hermanos alrededor del mundo, MiSion se sostiene y crece en obras de luz para las naciones.</p><div class="pg-ctas"><a class="pill" href="#donar">Donar ahora <svg><use href="#arrow"/></svg></a></div></div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+<section class="light " aria-label="Opciones para donar"><div class="pg-intro"><div class="k rv"><span class="eyebrow">Tu siembra</span><h2>Levantar mensajeros del <em>Evangelio Eterno.</em></h2></div><div class="t rv" style="--dl:.15s"><p>A través de tu siembra económica estarás ayudando a financiar la visión de entrenar a esta generación y levantar mensajeros que anuncien el mensaje más poderoso de la historia: el Evangelio Eterno.</p><p>También estarás contribuyendo a proyectos como «Pasión por Israel», el cuarto de oración «Betania» día y noche y becas para estudiantes internados en situación de imposibilidad económica.</p></div></div><div class="sc-grid" style="--acc:#f2876b"><article class="sc-card rv" style="--dl:0.00s"><span class="sc-spot" aria-hidden="true"></span><i class="sc-rail v l"></i><i class="sc-rail v r"></i><i class="sc-rail h t"></i><i class="sc-rail h b"></i><svg class="sc-x tl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg><svg class="sc-x br" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg><span class="sc-n">01</span><div class="sc-h"><span class="sc-ic"><svg viewBox="0 0 16 16"><path d="M8 13.6S2.2 10.2 2.2 6.1A2.9 2.9 0 0 1 8 4.6a2.9 2.9 0 0 1 5.8 1.5C13.8 10.2 8 13.6 8 13.6z" fill="currentColor"/></svg></span><h3>Pasión por Israel</h3></div><p>Ayudar a la edificación del Cuerpo de Cristo en la tierra de Jesús.</p></article><article class="sc-card rv" style="--dl:0.08s"><span class="sc-spot" aria-hidden="true"></span><i class="sc-rail v l"></i><i class="sc-rail v r"></i><i class="sc-rail h t"></i><i class="sc-rail h b"></i><svg class="sc-x tl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg><svg class="sc-x br" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg><span class="sc-n">02</span><div class="sc-h"><span class="sc-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 2"/></svg></span><h3>Betania, día y noche</h3></div><p>Un cuarto de oración y adoración sostenido las 24 horas.</p></article><article class="sc-card rv" style="--dl:0.16s"><span class="sc-spot" aria-hidden="true"></span><i class="sc-rail v l"></i><i class="sc-rail v r"></i><i class="sc-rail h t"></i><i class="sc-rail h b"></i><svg class="sc-x tl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg><svg class="sc-x br" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg><span class="sc-n">03</span><div class="sc-h"><span class="sc-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7.5" cy="7" r="3"/><path d="M2 17c.6-3 2.8-4.6 5.5-4.6S12.4 14 13 17"/><path d="M13 4.2a3 3 0 0 1 0 5.6M15 12.6c1.6.5 2.6 2 3 4.4"/></svg></span><h3>Becas de internado</h3></div><p>Para estudiantes internados en situación de imposibilidad económica.</p></article></div><div class="pg-head" id="donar"><div class="rv"><div class="eyebrow">Opciones para donar</div><h2>Elige cómo <em>sembrar.</em></h2></div></div><div class="pg-give pg-stagger">
+<article class="give"><span class="flag">🇦🇷 Desde Argentina</span><h3>Mercado Pago o transferencia</h3><p>Paga con Mercado Pago o transfiere a nuestra cuenta bancaria.</p>
+<div class="bank"><div><span>Cuenta corriente en pesos</span><b>180-013095/6</b><button class="copy" type="button" data-copy="180-013095/6">Copiar</button></div><div><span>CBU</span><b>0720180220000001309568</b><button class="copy" type="button" data-copy="0720180220000001309568">Copiar</button></div><div><span>Alias</span><b>MISION.CEM</b><button class="copy" type="button" data-copy="MISION.CEM">Copiar</button></div><div><span>Razón social</span><b>MISION CENTRO DE CAPACITACION</b><button class="copy" type="button" data-copy="MISION CENTRO DE CAPACITACION">Copiar</button></div><div><span>CUIT</span><b>30716282666</b><button class="copy" type="button" data-copy="30716282666">Copiar</button></div></div><div class="acts"><a class="pill" href="http://bit.ly/3EdqkAq" target="_blank" rel="noopener">Pagar con Mercado Pago <svg><use href="#arrow"/></svg></a></div></article>
+<article class="give"><span class="flag">🌎 Desde el exterior</span><h3>Tarjeta internacional</h3><p>Dona en dólares con tarjeta de forma segura a través de Stripe.</p><p>Si estás en Argentina y quieres transferir en dólares, escríbenos a <a href="mailto:adm.mision@gmail.com" style="text-decoration:underline">adm.mision@gmail.com</a>.</p>
+<div class="acts"><a class="pill" href="https://buy.stripe.com/7sI8x5bif6dTcJq288" target="_blank" rel="noopener">Donar desde el exterior <svg><use href="#arrow"/></svg></a></div></article>
+<article class="give feat"><span class="flag">Donación exclusiva</span><h3>Nuevo Campus</h3><p>Cada aporte es una piedra fundamental en la edificación de un lugar consagrado al Señor.</p>
+<div class="acts"><a class="pill" href="https://buy.stripe.com/8wM14DaebeKpgZG4gr" target="_blank" rel="noopener">Donar al campus <svg><use href="#arrow"/></svg></a><a class="gbtn glass" href="https://misioninstituto.com/campus/" target="_blank" rel="noopener">Conocer el proyecto</a></div></article>
+</div></section>
+<section class="pg-quote" aria-label="Cita">
+  <div class="qbg" aria-hidden="true"><video src="media/pages/eventos.mp4" poster="media/pages/eventos.jpg" muted loop playsinline preload="metadata" data-bg aria-hidden="true"></video></div><div class="qveil" aria-hidden="true"></div>
+  <div class="qwrap"><figure><blockquote>Y el que saciare, él también será <em>saciado.</em></blockquote><figcaption><span class="badge glass">Proverbios 11:25</span></figcaption></figure></div>
+</section>
+</main>
+
+<div class="cf-wrap" id="oficinas">
+<footer class="cf">
+  <div class="cf-in">
+    <div class="cf-top">
+      <div class="cf-brand">
+        <img class="flogo" src="media/mision-logo-blanco.png" alt="MiSion" width="151" height="32">
+        <p class="cf-sign">Manifestando su <em>Reino.</em></p>
+        <p class="cf-tag">Centro de entrenamiento ministerial desde 2003.</p>
+      </div>
+      <div class="cf-cols"><div><h4>Nosotros</h4><ul><li><a href="vision-y-proposito.html" >Visión y Propósito</a></li><li><a href="declaracion-de-fe.html" >Declaración de Fe</a></li><li><a href="nuestro-equipo.html" >Nuestro Equipo</a></li><li><a href="mision-musica.html" >MiSion Música</a></li></ul></div><div><h4>Carreras</h4><ul><li><a href="carrera-internado.html" >Internado Intensivo</a></li><li><a href="carrera-de-liderazgo.html" >Liderazgo</a></li><li><a href="carrera-de-adoracion.html" >Adoración</a></li><li><a href="carrera-ministerial-online.html" >Ministerial Online</a></li></ul></div><div><h4>Accesos</h4><ul><li><a href="eventos.html" >Eventos</a></li><li><a href="https://misioninstituto.com/campus/" target="_blank" rel="noopener">Campus</a></li><li><a href="donaciones.html" >Donar</a></li><li><a href="https://misioninstituto.quinttos.com" target="_blank" rel="noopener">Acceso alumnos</a></li><li><a href="contacto.html" >Contacto</a></li></ul></div></div>
+    </div>
+    <div class="cf-base">
+      <p>© <span id="yr">2026</span> MiSion Instituto · Benavidez 280, Monte Grande · <a href="mailto:info@misioninstituto.com">info@misioninstituto.com</a></p>
+      <div class="cf-soc" aria-label="Redes">
+      <a href="https://www.instagram.com/mision_instituto/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 16 16"><path d="M8 1.4c2.1 0 2.4 0 3.2.05 2.2.1 3.2 1.1 3.3 3.3.05.8.05 1.1.05 3.2s0 2.4-.05 3.2c-.1 2.2-1.1 3.2-3.3 3.3-.8.05-1.1.05-3.2.05s-2.4 0-3.2-.05c-2.2-.1-3.2-1.1-3.3-3.3C1.4 10.4 1.4 10.1 1.4 8s0-2.4.05-3.2c.1-2.2 1.1-3.2 3.3-3.3C5.6 1.4 5.9 1.4 8 1.4zM8 4.6a3.4 3.4 0 100 6.8 3.4 3.4 0 000-6.8zm0 5.6a2.2 2.2 0 110-4.4 2.2 2.2 0 010 4.4zm3.5-6.5a.8.8 0 100 1.6.8.8 0 000-1.6z"/></svg></a>
+      <a href="https://www.youtube.com/@MiSionCEM" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 16 16"><path d="M15.3 4.6a2 2 0 00-1.4-1.4C12.7 2.9 8 2.9 8 2.9s-4.7 0-5.9.3A2 2 0 00.7 4.6 21 21 0 00.4 8a21 21 0 00.3 3.4 2 2 0 001.4 1.4c1.2.3 5.9.3 5.9.3s4.7 0 5.9-.3a2 2 0 001.4-1.4c.2-1.1.3-2.3.3-3.4s-.1-2.3-.3-3.4zM6.5 10.2V5.8L10.4 8z"/></svg></a>
+      <a href="https://www.facebook.com/mision.instituto" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 16 16"><path d="M9.2 15V8.6h2.1l.3-2.5H9.2V4.5c0-.7.2-1.2 1.2-1.2h1.3V1.1A17 17 0 009.8 1C8 1 6.7 2.1 6.7 4.2v1.9H4.6v2.5h2.1V15z"/></svg></a>
+    </div>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="js/halden.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
